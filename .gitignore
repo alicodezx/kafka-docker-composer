@@ -3,3 +3,4 @@
 docker-compose.yaml
 prometheus.yml
 /docker-compose.yml
+__pycache__/
